@@ -1,0 +1,102 @@
+
+/* Base Typography & Smoothness */
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #F9F6F0;
+    color: #071324;
+    overflow-x: hidden;
+}
+
+/* Gold Gradient Buttons */
+.btn-gold {
+    background: linear-gradient(135deg, #F3C856 0%, #D49E2A 100%);
+    color: #071324;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-gold:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 10px 26px -6px rgba(230, 179, 61, 0.55);
+    transform: translateY(-1px);
+}
+
+.btn-gold:active {
+    transform: translateY(0);
+}
+
+/* Hero Subtle Grid & Radial Glow */
+.hero-bg {
+    background-color: #071324;
+    background-image:
+        radial-gradient(circle at 50% 18%, rgba(230, 179, 61, 0.14) 0%, rgba(7, 19, 36, 0) 58%),
+        linear-gradient(rgba(230, 179, 61, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(230, 179, 61, 0.04) 1px, transparent 1px);
+    background-size: 100% 100%, 44px 44px, 44px 44px;
+}
+
+/* Animated Trade Route Arcs */
+@keyframes dashFlow {
+    to {
+        stroke-dashoffset: -28;
+    }
+}
+
+.trade-arc {
+    stroke-dasharray: 5 5;
+    animation: dashFlow 2.2s linear infinite;
+}
+
+/* Pulsing Hub & WhatsApp Ring */
+@keyframes pulseRing {
+    0% {
+        transform: scale(0.95);
+        opacity: 0.75;
+    }
+
+    70% {
+        transform: scale(1.38);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1.38);
+        opacity: 0;
+    }
+}
+
+.wa-pulse::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 9999px;
+    background-color: #25D366;
+    animation: pulseRing 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    z-index: -1;
+}
+
+/* Print Styles for Technical Specification Sheet Modal */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #specModalContent,
+    #specModalContent * {
+        visibility: visible;
+    }
+
+    #specModalContent {
+        position: fixed;
+        inset: 0;
+        background: white !important;
+        color: #071324 !important;
+        box-shadow: none !important;
+        max-height: none !important;
+        overflow: visible !important;
+        padding: 24px !important;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+}
