@@ -4,7 +4,8 @@
 <head>
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<title>Star Ocean Exim — Indian Merchant Exporter | Dehydrated Vegetables &amp; Food Ingredients</title>
+	<title>Star Ocean Exim</title>
+	<link rel="icon" href="images/favicon.ico" sizes="any">
 	<meta name="description"
 		content="Star Ocean Exim is an Indian merchant exporter based in Jamnagar, Gujarat, supplying export-grade dehydrated onion, garlic, vegetables, and food ingredients to global markets." />
 
@@ -69,36 +70,11 @@
 		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 			<div class="flex items-center justify-between h-16 sm:h-20">
 				<!-- Brand Logo & Wordmark -->
-				<a href="#home" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
-					<!-- Custom Circular SVG Maritime North-Star Emblem -->
-					<svg class="w-10 h-10 sm:w-11 sm:h-11 shrink-0" viewBox="0 0 64 64" fill="none"
-						xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-						<circle cx="32" cy="32" r="30" fill="#071324" stroke="#E6B33D" stroke-width="2.2" />
-						<circle cx="32" cy="32" r="24" stroke="#E6B33D" stroke-opacity="0.4" stroke-width="1"
-							stroke-dasharray="2 3" />
-						<!-- 4-point North Star -->
-						<path d="M32 9L36.5 27.5L55 32L36.5 36.5L32 55L27.5 36.5L9 32L27.5 27.5L32 9Z"
-							fill="url(#starGrad)" />
-						<!-- Minor Compass Points -->
-						<path d="M32 22L34.5 29.5L42 32L34.5 34.5L32 42L29.5 34.5L22 32L29.5 29.5L32 22Z"
-							fill="#071324" />
-						<circle cx="32" cy="32" r="3.2" fill="#F3C856" />
-						<defs>
-							<linearGradient id="starGrad" x1="9" y1="9" x2="55" y2="55" gradientUnits="userSpaceOnUse">
-								<stop stop-color="#F6D574" />
-								<stop offset="1" stop-color="#C9911E" />
-							</linearGradient>
-						</defs>
-					</svg>
-					<div class="leading-tight">
-						<div
-							class="font-serif text-sm sm:text-base font-bold tracking-wider text-gold-300 group-hover:text-gold-400 transition">
-							STAR OCEAN EXIM
-						</div>
-						<div
-							class="text-[9px] sm:text-[10px] tracking-[0.16em] text-slate-300/80 uppercase font-medium">
-							Indian Merchant Exporter • Jamnagar
-						</div>
+				<!-- Brand Logo -->
+				<a href="#home" class="flex items-center shrink-0 group">
+					<div class="bg-white/95 rounded-xl px-3 py-1.5 shadow-sm group-hover:bg-white transition">
+						<img src="images/logo-mark.png" alt="Star Ocean Exim"
+							class="h-8 sm:h-10 w-auto object-contain" />
 					</div>
 				</a>
 
@@ -139,15 +115,10 @@
 			class="relative z-10 bg-navy-900 border-b border-gold-400/30 min-h-screen sm:min-h-0 sm:max-w-md sm:ml-auto flex flex-col justify-between p-6 shadow-2xl">
 			<div>
 				<div class="flex items-center justify-between pb-5 border-b border-navy-700">
-					<div class="flex items-center gap-2.5">
-						<svg class="w-9 h-9" viewBox="0 0 64 64" fill="none">
-							<circle cx="32" cy="32" r="30" fill="#071324" stroke="#E6B33D" stroke-width="2.2" />
-							<path d="M32 9L36.5 27.5L55 32L36.5 36.5L32 55L27.5 36.5L9 32L27.5 27.5L32 9Z"
-								fill="#E6B33D" />
-							<circle cx="32" cy="32" r="4" fill="#071324" />
-						</svg>
-						<span class="font-serif text-base font-bold tracking-wider text-gold-300">STAR OCEAN EXIM</span>
-					</div>
+					<a href="#home" class="drawer-link bg-white/95 rounded-xl px-3 py-1.5 inline-flex items-center">
+						<img src="images/logo-mark.png" alt="Star Ocean Exim"
+							class="h-8 w-auto object-contain" />
+					</a>
 					<button id="closeDrawerBtn" type="button" aria-label="Close menu"
 						class="p-2 rounded-lg text-gold-300 hover:bg-navy-800 border border-gold-400/25">
 						<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -1417,7 +1388,12 @@
 			</div>
 
 			<!-- 8 Certification Cards (Rendered Dynamically for Clean Verification Modal) -->
-			<div id="certificationsGrid" class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+			<!-- Membership & Certifications Infinite Slider -->
+			<div class="mt-10 cert-slider-wrap py-3">
+				<div id="certificationsSlider" class="cert-slider-track">
+					<!-- Populated Dynamically by js/main.js -->
+				</div>
+			</div>
 
 			<!-- Dark Navy Verification CTA Banner -->
 			<div
@@ -1861,20 +1837,10 @@
 			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-navy-800">
 				<!-- Brand -->
 				<div>
-					<div class="flex items-center gap-2.5">
-						<svg class="w-10 h-10 shrink-0" viewBox="0 0 64 64" fill="none">
-							<circle cx="32" cy="32" r="30" fill="#071324" stroke="#E6B33D" stroke-width="2.2" />
-							<path d="M32 9L36.5 27.5L55 32L36.5 36.5L32 55L27.5 36.5L9 32L27.5 27.5L32 9Z"
-								fill="#E6B33D" />
-							<circle cx="32" cy="32" r="4" fill="#071324" />
-						</svg>
-						<div>
-							<div class="font-serif text-base font-bold tracking-wider text-gold-300">STAR OCEAN EXIM
-							</div>
-							<div class="text-[9px] tracking-[0.16em] text-slate-400 uppercase">Indian Merchant Exporter
-								• Jamnagar</div>
-						</div>
-					</div>
+					<a href="#home" class="inline-flex items-center bg-white/95 rounded-xl px-3.5 py-2 shadow-sm">
+						<img src="images/logo-mark.png" alt="Star Ocean Exim"
+							class="h-10 w-auto object-contain" />
+					</a>
 					<p class="mt-4 text-xs sm:text-sm text-slate-400 leading-relaxed">
 						Star Ocean Exim is an Indian merchant exporter based in Jamnagar, Gujarat. We connect
 						international buyers with carefully selected Indian suppliers, specializing in premium

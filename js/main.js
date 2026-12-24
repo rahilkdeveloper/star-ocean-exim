@@ -1,162 +1,317 @@
-
 /**
  * CENTRALIZED DEVELOPER CONFIGURATION
- * Easily update WhatsApp number, Google Apps Script URL, or toggle direct PDF brochure links.
+ * Easily update WhatsApp number or Google Apps Script URL here.
  */
 const SITE_CONFIG = {
 	companyName: 'Star Ocean Exim',
-	whatsappNumber: '919638713997',
-	phoneDisplay: '+91 96387 13997',
+	whatsappNumber: '919998045206',
+	phoneDisplay: '+91 99980 45206',
 	location: 'Jamnagar, Gujarat, India',
 	// Paste your deployed Google Apps Script Web App URL here when ready for live sheet logging:
 	googleScriptUrl: '',
-	// Set to true once you upload real PDFs to /brochures/ to open PDFs directly on "View Details":
-	useDirectPdfLinks: false,
 };
 
 /**
- * PRODUCT CATALOGUE DATA (10 Dehydrated Vegetable Products)
+ * PRODUCT CATALOGUE DATA (16 Dehydrated Vegetables & Spices)
+ * Add a PDF path inside `pdfUrls` for any form when ready; leave as '' to show the spec modal box.
  */
 const PRODUCTS = [
 	{
-		id: 'dehydrated-onion',
-		name: 'Dehydrated Onion',
+		id: 'white-onion',
+		name: 'White Onion',
 		hsCode: '07122000',
 		origin: 'Gujarat, India',
 		moisture: 'Max 5% – 6%',
-		meshSize: '80–100 Mesh (Powder) / 8–15 mm (Flakes)',
+		meshSize: '80–100 Mesh (Powder) / 8–15 mm (Flakes & Slices)',
 		shelfLife: '18–24 Months (Cool, Dry Storage)',
 		packaging: '10kg, 20kg, 25kg, 50kg PP/LDPE Lined Bags & Cartons',
-		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Pungent, highly aromatic dehydrated Indian onion available in fine powder, toasted/natural flakes, and sliced cuts.',
-		pdfUrl: '/brochures/dehydrated-onion-spec.pdf',
-		colors: { main: '#D97719', light: '#F4A949', dark: '#9A4809', flake: '#FDE68A' },
+		forms: ['POWDER', 'SLICES', 'FLAKES'],
+		description: 'Mild, sweet, off-white dehydrated Indian white onion ideal for cream soups, white sauces, dressings, and seasoning blends.',
+		colors: { main: '#D6CFC2', light: '#F5F2EB', dark: '#9C9486', flake: '#FFFFFF' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-white-onion-powder.pdf',
+			'SLICES': '/brochures/star-ocean-exim-white-onion-slices.pdf',
+			'FLAKES': '/brochures/star-ocean-exim-white-onion-flakes.pdf',
+		},
+		image: '/images/products/white-onion.webp',
 	},
 	{
-		id: 'dehydrated-garlic',
-		name: 'Dehydrated Garlic',
+		id: 'red-onion',
+		name: 'Red Onion',
+		hsCode: '07122000',
+		origin: 'Gujarat, India',
+		moisture: 'Max 5% – 6%',
+		meshSize: '80–100 Mesh (Powder) / 8–15 mm (Flakes & Slices)',
+		shelfLife: '18–24 Months (Cool, Dry Storage)',
+		packaging: '10kg, 20kg, 25kg, 50kg PP/LDPE Lined Bags & Cartons',
+		forms: ['POWDER', 'SLICES', 'FLAKES'],
+		description: 'Sharp, strongly pungent reddish-purple dehydrated red onion crafted for curries, meat marinades, BBQ rubs, and savory gravies.',
+		colors: { main: '#881337', light: '#BE123C', dark: '#4C0519', flake: '#FDA4AF' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-red-onion-powder.pdf',
+			'SLICES': '/brochures/star-ocean-exim-red-onion-slices.pdf',
+			'FLAKES': '/brochures/star-ocean-exim-red-onion-flakes.pdf',
+		},
+		image: '',
+	},
+	{
+		id: 'pink-onion',
+		name: 'Pink Onion',
+		hsCode: '07122000',
+		origin: 'Gujarat, India',
+		moisture: 'Max 5% – 6%',
+		meshSize: '80–100 Mesh (Powder) / 8–15 mm (Flakes & Slices)',
+		shelfLife: '18–24 Months (Cool, Dry Storage)',
+		packaging: '10kg, 20kg, 25kg, 50kg PP/LDPE Lined Bags & Cartons',
+		forms: ['POWDER', 'SLICES', 'FLAKES'],
+		description: 'Aromatic, medium-pungency dehydrated Indian pink onion widely used in instant noodles, soup mixes, and bulk spice formulations.',
+		colors: { main: '#D97719', light: '#F4A949', dark: '#9A4809', flake: '#FDE68A' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-pink-onion-powder.pdf',
+			'SLICES': '/brochures/star-ocean-exim-pink-onion-slices.pdf',
+			'FLAKES': '/brochures/star-ocean-exim-pink-onion-flakes.pdf',
+		},
+		image: '/images/products/pink-onion.png',
+	},
+	{
+		id: 'garlic',
+		name: 'Garlic',
 		hsCode: '07129020',
 		origin: 'Gujarat, India',
 		moisture: 'Max 6%',
-		meshSize: '80–100 Mesh (Powder) / 40–80 Mesh (Granules)',
+		meshSize: '80–100 Mesh (Powder) / 8–15 mm (Flakes)',
 		shelfLife: '18–24 Months (Cool, Dry Storage)',
 		packaging: '10kg, 20kg, 25kg, 50kg Heat-Sealed Liners & Cartons',
-		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Robust and rich Indian garlic processed into fine powder, minced granules, crisp flakes, and sliced forms.',
-		pdfUrl: '/brochures/dehydrated-garlic-spec.pdf',
+		forms: ['POWDER', 'FLAKES'],
+		description: 'Robust, rich dehydrated Indian garlic processed into fine free-flowing powder and crisp aromatic flakes.',
 		colors: { main: '#C4681C', light: '#E3974F', dark: '#7F3B0B', flake: '#FCD9A8' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-garlic-powder.pdf',
+			'FLAKES': '/brochures/star-ocean-exim-garlic-flakes.pdf',
+		},
+		image: '/images/products/garlic.webp',
 	},
 	{
-		id: 'dehydrated-potato',
-		name: 'Dehydrated Potato',
-		hsCode: '07129040',
-		origin: 'Gujarat, India',
-		moisture: 'Max 7%',
-		meshSize: '60–80 Mesh (Powder) / 6–10 mm (Dices/Flakes)',
-		shelfLife: '18 Months (Cool, Dry Storage)',
-		packaging: '20kg, 25kg Kraft Paper / PP Bags with Inner Liner',
-		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Premium starchy potato ingredients in versatile powder, diced flakes, and sliced formats for food manufacturing.',
-		pdfUrl: '/brochures/dehydrated-potato-spec.pdf',
-		colors: { main: '#D4A526', light: '#F3D267', dark: '#946E0D', flake: '#FEF3C7' },
+		id: 'turmeric',
+		name: 'Turmeric',
+		hsCode: '09103030',
+		origin: 'India',
+		moisture: 'Max 8% – 10%',
+		meshSize: '60–80 Mesh (Powder) / Dried Slices & Flakes',
+		shelfLife: '24 Months (Cool, Dry Storage)',
+		packaging: '20kg, 25kg, 50kg Food-Grade Lined PP / Kraft Bags',
+		forms: ['POWDER', 'SLICES', 'FLAKES'],
+		description: 'High-curcumin golden Indian turmeric available in vibrant fine powder, dried slices, and coarse flakes for food and spice processing.',
+		colors: { main: '#CA8A04', light: '#FACC15', dark: '#854D0E', flake: '#FEF08A' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-turmeric-powder.pdf',
+			'SLICES': '/brochures/star-ocean-exim-turmeric-slices.pdf',
+			'FLAKES': '/brochures/star-ocean-exim-turmeric-flakes.pdf',
+		},
+		image: '',
 	},
 	{
-		id: 'dehydrated-carrot',
-		name: 'Dehydrated Carrot',
+		id: 'drumstick',
+		name: 'Drumstick (Moringa)',
 		hsCode: '07129090',
 		origin: 'Gujarat, India',
 		moisture: 'Max 6% – 7%',
-		meshSize: '60–80 Mesh (Powder) / 3x3mm, 6x6mm (Flakes)',
+		meshSize: '80–100 Mesh (Powder) / Dried Flakes',
+		shelfLife: '18 Months (Cool, Dry Storage)',
+		packaging: '10kg, 20kg, 25kg Moisture-Barrier Lined Cartons & Bags',
+		forms: ['POWDER', 'FLAKES'],
+		description: 'Nutrient-dense dehydrated drumstick (moringa) powder and flakes for health foods, culinary premixes, and nutraceutical blends.',
+		colors: { main: '#15803D', light: '#4ADE80', dark: '#14532D', flake: '#BBF7D0' },
+		pdfUrls: {
+			'POWDER': '',
+			'FLAKES': '',
+		},
+		image: '/images/products/drumstick.webp',
+	},
+	{
+		id: 'chilli',
+		name: 'Chilli',
+		hsCode: '09042211',
+		origin: 'India',
+		moisture: 'Max 8% – 10%',
+		meshSize: '40–60 Mesh (Powder) / Crushed Flakes',
+		shelfLife: '18–24 Months (Cool, Dry Storage)',
+		packaging: '10kg, 25kg, 50kg Moisture-Barrier PP / Kraft Bags',
+		forms: ['POWDER', 'FLAKES'],
+		description: 'Fiery, natural-color Indian red chilli processed into uniform seasoning powder and crushed flakes with controlled heat levels.',
+		colors: { main: '#B91C1C', light: '#EF4444', dark: '#7F1D1D', flake: '#FCA5A5' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-red-chili-powder.pdf',
+			'FLAKES': '/brochures/star-ocean-exim-red-chili-flakes.pdf',
+		},
+		image: '/images/products/chilli.webp',
+	},
+	{
+		id: 'carrot',
+		name: 'Carrot',
+		hsCode: '07129090',
+		origin: 'Gujarat, India',
+		moisture: 'Max 6% – 7%',
+		meshSize: '60–80 Mesh (Powder) / 3x3mm, 6x6mm (Flakes & Slices)',
 		shelfLife: '18 Months (Cool, Dry Storage)',
 		packaging: '10kg, 20kg, 25kg Poly-Lined Cartons & Bags',
 		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Vibrant orange dehydrated carrot offering natural beta-carotene, sweetness, and tender rehydration texture.',
-		pdfUrl: '/brochures/dehydrated-carrot-spec.pdf',
+		description: 'Vibrant orange dehydrated carrot offering natural beta-carotene, mild sweetness, and rapid rehydration for soups and noodles.',
 		colors: { main: '#EA580C', light: '#FB923C', dark: '#9A3412', flake: '#FED7AA' },
+		pdfUrls: {
+			'POWDER': '',
+			'FLAKES': '',
+			'SLICES': '',
+		},
+		image: '/images/products/carrot.webp',
 	},
 	{
-		id: 'dehydrated-cabbage',
-		name: 'Dehydrated Cabbage',
+		id: 'potato',
+		name: 'Potato',
+		hsCode: '07129040',
+		origin: 'Gujarat, India',
+		moisture: 'Max 7%',
+		meshSize: '60–80 Mesh (Powder) / 6–10 mm (Flakes & Slices)',
+		shelfLife: '18 Months (Cool, Dry Storage)',
+		packaging: '20kg, 25kg Kraft Paper / PP Bags with Inner Liner',
+		forms: ['POWDER', 'FLAKES', 'SLICES'],
+		description: 'Premium starchy dehydrated potato in versatile powder, flakes, and sliced formats for snacks, soups, and ready-to-eat meals.',
+		colors: { main: '#D4A526', light: '#F3D267', dark: '#946E0D', flake: '#FEF3C7' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-potato-powder.pdf',
+			'FLAKES': '/brochures/star-ocean-exim-potato-flakes.pdf',
+			'SLICES': '/brochures/star-ocean-exim-potato-slices.pdf',
+		},
+		image: '/images/products/potato.png',
+	},
+	{
+		id: 'tomato',
+		name: 'Tomato',
+		hsCode: '07129090',
+		origin: 'Gujarat, India',
+		moisture: 'Max 5% – 6%',
+		meshSize: '80–100 Mesh (Powder) / Flakes & Slices',
+		shelfLife: '12–18 Months (Cool, Dry Storage)',
+		packaging: '10kg, 20kg High-Barrier Foil/LDPE Cartons',
+		forms: ['POWDER', 'SLICES', 'FLAKES'],
+		description: 'Intense tangy umami dehydrated tomato powder, flakes, and slices tailored for sauces, snack dusting, and instant soup bases.',
+		colors: { main: '#DC2626', light: '#F87171', dark: '#7F1D1D', flake: '#FECACA' },
+		pdfUrls: {
+			'POWDER': '',
+			'SLICES': '',
+			'FLAKES': '',
+		},
+		image: '',
+	},
+	{
+		id: 'green-peas',
+		name: 'Green Peas',
+		hsCode: '07131000',
+		origin: 'Gujarat, India',
+		moisture: 'Max 6% – 7%',
+		meshSize: '80 Mesh (Powder) / Flakes & Splits',
+		shelfLife: '18 Months (Cool, Dry Storage)',
+		packaging: '20kg, 25kg Food-Grade Lined Bags & Cartons',
+		forms: ['POWDER', 'FLAKES'],
+		description: 'Bright green, tender-rehydrating dehydrated green peas in fine plant-protein powder and crisp flake formats.',
+		colors: { main: '#16A34A', light: '#34D399', dark: '#064E3B', flake: '#A7F3D0' },
+		pdfUrls: {
+			'POWDER': '',
+			'FLAKES': '',
+		},
+		image: '/images/products/green-peas.png',
+	},
+	{
+		id: 'beetroot',
+		name: 'Beetroot',
+		hsCode: '07129090',
+		origin: 'Gujarat, India',
+		moisture: 'Max 6% – 7%',
+		meshSize: '80–100 Mesh (Powder) / Flakes & Slices',
+		shelfLife: '18 Months (Cool, Dry Storage)',
+		packaging: '10kg, 20kg High-Barrier Foil/LDPE Liners & Cartons',
+		forms: ['POWDER', 'SLICES', 'FLAKES'],
+		description: 'Deep crimson dehydrated beetroot rich in natural pigments and earthy sweetness for natural coloring, snacks, and health mixes.',
+		colors: { main: '#9D174D', light: '#EC4899', dark: '#500724', flake: '#FBCFE8' },
+		pdfUrls: {
+			'POWDER': '',
+			'SLICES': '',
+			'FLAKES': '',
+		},
+		image: '/images/products/beetroot.webp',
+	},
+	{
+		id: 'cabbage',
+		name: 'Cabbage',
 		hsCode: '07129090',
 		origin: 'Gujarat, India',
 		moisture: 'Max 6%',
 		meshSize: '60–80 Mesh (Powder) / 10x10mm (Flakes)',
 		shelfLife: '12–18 Months (Cool, Dry Storage)',
 		packaging: '10kg, 15kg, 20kg Moisture-Barrier Cartons',
-		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Crisp green and white cabbage flakes and powder providing crunchy texture and mild savory vegetal notes.',
-		pdfUrl: '/brochures/dehydrated-cabbage-spec.pdf',
-		colors: { main: '#16A34A', light: '#4ADE80', dark: '#14532D', flake: '#BBF7D0' },
-	},
-	{
-		id: 'dehydrated-green-peas',
-		name: 'Dehydrated Green Peas',
-		hsCode: '07131000',
-		origin: 'Gujarat, India',
-		moisture: 'Max 6% – 7%',
-		meshSize: 'Whole / Splits / 80 Mesh Powder',
-		shelfLife: '18 Months (Cool, Dry Storage)',
-		packaging: '20kg, 25kg Food-Grade Lined Bags & Cartons',
-		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Bright green, tender rehydrating whole peas, splits, flakes, and fine plant-protein powder.',
-		pdfUrl: '/brochures/dehydrated-green-peas-spec.pdf',
-		colors: { main: '#15803D', light: '#34D399', dark: '#064E3B', flake: '#A7F3D0' },
-	},
-	{
-		id: 'dehydrated-green-beans',
-		name: 'Dehydrated Green Beans',
-		hsCode: '07129090',
-		origin: 'Gujarat, India',
-		moisture: 'Max 6%',
-		meshSize: '10–15 mm Cuts / Flakes / 80 Mesh Powder',
-		shelfLife: '18 Months (Cool, Dry Storage)',
-		packaging: '10kg, 20kg Poly-Lined Corrugated Cartons',
-		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Firm, fiber-rich tender green bean cuts, flakes, and nutrient-dense dehydrated powder.',
-		pdfUrl: '/brochures/dehydrated-green-beans-spec.pdf',
+		forms: ['POWDER', 'FLAKES'],
+		description: 'Crisp dehydrated green and white cabbage flakes and powder delivering crunchy rehydrated texture for instant noodles and soups.',
 		colors: { main: '#65A30D', light: '#A3E635', dark: '#365314', flake: '#D9F99D' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-cabbage-powder.pdf',
+			'FLAKES': '/brochures/star-ocean-exim-cabbage-flakes.pdf',
+		},
+		image: '',
 	},
 	{
-		id: 'dehydrated-bell-pepper',
-		name: 'Dehydrated Bell Pepper',
+		id: 'green-pepper',
+		name: 'Green Pepper',
 		hsCode: '07129090',
 		origin: 'Gujarat, India',
 		moisture: 'Max 6% – 7%',
-		meshSize: '6x6mm, 9x9mm Flakes / 60–80 Mesh Powder',
+		meshSize: '60–80 Mesh (Powder) / Flakes & Slices',
 		shelfLife: '18 Months (Cool, Dry Storage)',
 		packaging: '10kg, 20kg Heat-Sealed Foil/LDPE Liners',
 		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Aromatic red and green capsicum flakes, dices, and colorful seasoning powders with zesty sweetness.',
-		pdfUrl: '/brochures/dehydrated-bell-pepper-spec.pdf',
-		colors: { main: '#DC2626', light: '#F87171', dark: '#7F1D1D', flake: '#FECACA' },
+		description: 'Fresh-aroma dehydrated green pepper in uniform powder, flakes, and sliced cuts for savory seasonings and ready-meal garnishes.',
+		colors: { main: '#15803D', light: '#22C55E', dark: '#14532D', flake: '#BBF7D0' },
+		pdfUrls: {
+			'POWDER': '',
+			'FLAKES': '',
+			'SLICES': '',
+		},
+		image: '',
 	},
 	{
-		id: 'dehydrated-sweet-corn',
-		name: 'Dehydrated Sweet Corn',
+		id: 'bell-pepper',
+		name: 'Bell Pepper',
 		hsCode: '07129090',
 		origin: 'Gujarat, India',
 		moisture: 'Max 6% – 7%',
-		meshSize: 'Whole Kernels / Coarse Meal / Fine Powder',
+		meshSize: '6x6mm, 9x9mm (Flakes) / 60–80 Mesh (Powder)',
 		shelfLife: '18 Months (Cool, Dry Storage)',
-		packaging: '20kg, 25kg Poly-Lined Kraft / PP Bags',
-		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Sweet, golden-yellow corn kernels and meal offering natural sweetness and hearty mouthfeel.',
-		pdfUrl: '/brochures/dehydrated-sweet-corn-spec.pdf',
-		colors: { main: '#CA8A04', light: '#FACC15', dark: '#713F12', flake: '#FEF08A' },
+		packaging: '10kg, 20kg Heat-Sealed Foil/LDPE Liners',
+		forms: ['POWDER', 'FLAKES'],
+		description: 'Colorful, zesty dehydrated red and green capsicum flakes and seasoning powder with bright visual appeal.',
+		colors: { main: '#E11D48', light: '#FB7185', dark: '#881337', flake: '#FFE4E6' },
+		pdfUrls: {
+			'POWDER': '',
+			'FLAKES': '',
+		},
+		image: '',
 	},
 	{
-		id: 'dehydrated-tomato',
-		name: 'Dehydrated Tomato',
-		hsCode: '07129090',
+		id: 'cumin-seeds',
+		name: 'Cumin Seeds',
+		hsCode: '09093129',
 		origin: 'Gujarat, India',
-		moisture: 'Max 5% – 6%',
-		meshSize: '80–100 Mesh (Spray/Air-Dried) / Flakes & Slices',
-		shelfLife: '12–18 Months (Cool, Dry Storage)',
-		packaging: '10kg, 20kg High-Barrier Foil/LDPE Cartons',
-		forms: ['POWDER', 'FLAKES', 'SLICES'],
-		description: 'Intense tangy umami tomato powder, granules, and sun-dried style dehydrated flakes and slices.',
-		pdfUrl: '/brochures/dehydrated-tomato-spec.pdf',
-		colors: { main: '#B91C1C', light: '#EF4444', dark: '#7F1D1D', flake: '#FCA5A5' },
+		moisture: 'Max 8% – 9%',
+		meshSize: '60–80 Mesh (Powder) / Machine-Cleaned Whole Seeds',
+		shelfLife: '24 Months (Cool, Dry Storage)',
+		packaging: '25kg, 50kg PP / Kraft Paper Bags with Inner Liner',
+		forms: ['POWDER', 'WHOLE SEEDS'],
+		description: 'Warm, earthy Gujarat cumin (Jeera) supplied as machine-cleaned whole seeds and freshly ground aromatic cumin powder.',
+		colors: { main: '#92400E', light: '#D97706', dark: '#451A03', flake: '#FDE68A' },
+		pdfUrls: {
+			'POWDER': '/brochures/star-ocean-exim-cumin-powder.pdf',
+			'WHOLE SEEDS': '/brochures/star-ocean-exim-whole-cumin-seeds.pdf',
+		},
+		image: '',
 	},
 ];
 
@@ -173,6 +328,17 @@ const CERTIFICATIONS = [
 	{ code: 'PAN', status: 'Registered', title: 'PAN Registration', authority: 'Income Tax Department, Government of India', desc: 'Permanent Account Number establishing statutory financial identity and transparent banking protocols for foreign remittance.' },
 	{ code: 'MSME', status: 'Registered', title: 'MSME Udyam Registration', authority: 'Ministry of Micro, Small and Medium Enterprises', desc: 'Official enterprise recognition under Government of India promoting manufacturing and merchant export capabilities.' },
 ];
+
+/**
+ * Helper: Format form key for readable display (e.g., 'WHOLE SEEDS' -> 'Whole Seeds')
+ */
+function formatFormLabel(form) {
+	return form
+		.toLowerCase()
+		.split(' ')
+		.map(w => w.charAt(0).toUpperCase() + w.slice(1))
+		.join(' ');
+}
 
 /**
  * Helper: Generate Custom SVG Dehydrated Mound Illustration
@@ -228,7 +394,9 @@ function renderProducts(filter = 'all') {
 	const filtered = filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.forms.includes(filter));
 
 	grid.innerHTML = filtered.map(product => {
-		const waMsg = `Hello ${SITE_CONFIG.companyName}, I would like to request a quote for ${product.name} (${filter === 'all' ? 'Powder / Flakes / Slices' : filter}). Please share pricing and specifications.`;
+		const availableFormsText = product.forms.map(formatFormLabel).join(' / ');
+		const selectedFormText = filter === 'all' ? availableFormsText : formatFormLabel(filter);
+		const waMsg = `Hello ${SITE_CONFIG.companyName}, I would like to request a quote for ${product.name} (${selectedFormText}). Please share pricing and specifications.`;
 		const waHref = buildWhatsAppUrl(waMsg);
 
 		return `
@@ -242,15 +410,21 @@ function renderProducts(filter = 'all') {
                 <span class="text-[10px] text-slate-400 font-mono">HS ${product.hsCode}</span>
               </div>
 
-              <div class="my-1">${createProductMoundSVG(product)}</div>
+              <div class="my-1">
+				${product.image
+					? `<img src="${product.image}" alt="${product.name}" loading="lazy" decoding="async"
+					class="w-full h-36 object-cover rounded-xl my-2 border border-gold-400/20" />`
+					: `<div class="my-1">${createProductMoundSVG(product)}</div>`
+				}
+			  </div>
 
-              <div class="flex items-center justify-center gap-2">
+              <!-- <div class="flex flex-wrap items-center justify-center gap-2">
                 ${product.forms.map(f => `
                   <span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold tracking-wider uppercase border ${filter === f ? 'bg-gold-400 text-navy-950 border-gold-400' : 'bg-navy-900/80 text-slate-300 border-navy-600'}">
                     ${f}
                   </span>
                 `).join('')}
-              </div>
+              </div> -->
             </div>
 
             <!-- Bottom White Body -->
@@ -282,46 +456,102 @@ function renderProducts(filter = 'all') {
 }
 
 /**
- * Render Certifications Grid
+ * Render Membership & Certifications Infinite Slider
+ * Duplicates the track once for seamless 50% CSS marquee looping.
  */
 function renderCertifications() {
-	const grid = document.getElementById('certificationsGrid');
-	grid.innerHTML = CERTIFICATIONS.map((cert, idx) => `
-        <div class="bg-white rounded-2xl border border-ivory-border p-5 sm:p-6 shadow-card flex flex-col justify-between hover:border-gold-400/60 transition">
+	const track = document.getElementById('certificationsSlider');
+	if (!track) return;
+
+	const renderSlide = (cert, idx) => `
+        <button type="button" onclick="openCertModal(${idx})"
+          class="group shrink-0 w-48 sm:w-56 bg-white rounded-2xl border border-ivory-border p-5 shadow-card hover:border-gold-400 hover:-translate-y-0.5 transition flex flex-col items-center justify-center text-center gap-2.5">
+          ${cert.logo
+			? `<img src="${cert.logo}" alt="${cert.title}" class="h-14 w-auto object-contain" />`
+			: `<div class="h-14 w-full rounded-xl bg-ivory-50 border border-ivory-border flex items-center justify-center font-serif text-base font-extrabold tracking-wider text-navy-900 group-hover:text-gold-600 transition">
+                 ${cert.code}
+               </div>`
+		}
           <div>
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-ivory-100 border border-ivory-border text-[11px] font-bold text-navy-900">
-                🏛️ ${cert.code}
-              </span>
-              <span class="px-2.5 py-1 rounded-full bg-[#E7F7EE] text-[#15803D] text-[10px] font-bold">
-                ${cert.status}
-              </span>
+            <div class="text-xs font-bold text-navy-900 leading-snug">${cert.title}</div>
+            <div class="mt-1 inline-block px-2 py-0.5 rounded-full bg-[#E7F7EE] text-[#15803D] text-[10px] font-bold">
+              ${cert.status}
             </div>
-            <h3 class="mt-4 font-serif text-lg font-bold text-navy-900">${cert.title}</h3>
-            <div class="mt-1 text-xs font-semibold text-gold-600 leading-snug">${cert.authority}</div>
-            <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">${cert.desc}</p>
           </div>
-          <button type="button" onclick="openCertModal(${idx})" class="mt-5 pt-3.5 border-t border-ivory-border w-full text-left flex items-center justify-between text-xs font-semibold text-slate-500 hover:text-gold-600 transition">
-            <span>Document on File</span>
-            <span class="underline">Click to Preview →</span>
-          </button>
-        </div>
-      `).join('');
+        </button>
+      `;
+
+	const slidesHtml = CERTIFICATIONS.map((cert, idx) => renderSlide(cert, idx)).join('');
+	// Duplicate slides for seamless infinite loop
+	track.innerHTML = slidesHtml + slidesHtml;
 }
 
 /**
- * Product Technical Specification Sheet Modal
+ * Handle "View Details" Click:
+ * - If a subcategory filter is selected -> open PDF if available, else show spec box.
+ * - If "all" is selected -> ask user which available subcategory they want to view.
  */
 function openSpecModal(productId) {
 	const product = PRODUCTS.find(p => p.id === productId);
 	if (!product) return;
 
-	if (SITE_CONFIG.useDirectPdfLinks && product.pdfUrl) {
-		window.open(product.pdfUrl, '_blank', 'noopener,noreferrer');
+	if (activeFilter !== 'all') {
+		openFormDetails(productId, activeFilter);
 		return;
 	}
 
-	const waHref = buildWhatsAppUrl(`Hello ${SITE_CONFIG.companyName}, I reviewed the technical specification sheet for ${product.name} (HS ${product.hsCode}) and would like a quotation.`);
+	// If "All" is selected, prompt user to pick one of this product's available subcategories
+	const modal = document.getElementById('specModal');
+	const content = document.getElementById('specModalContent');
+
+	content.innerHTML = `
+        <div class="bg-navy-900 text-white p-6 flex items-start justify-between gap-4">
+          <div>
+            <div class="text-[10px] font-bold tracking-[0.18em] text-gold-400 uppercase">Select Subcategory</div>
+            <h3 class="mt-1 font-serif text-2xl font-bold">${product.name}</h3>
+            <div class="mt-1 text-xs text-slate-300">Choose a form to view its specification sheet</div>
+          </div>
+          <button type="button" onclick="closeSpecModal()" class="no-print p-2 rounded-lg bg-navy-800 text-slate-300 hover:text-white" aria-label="Close modal">✕</button>
+        </div>
+        <div class="p-6 space-y-3">
+          ${product.forms.map(form => {
+		const hasPdf = Boolean(product.pdfUrls && product.pdfUrls[form]);
+		return `
+              <button type="button" onclick="openFormDetails('${product.id}', '${form}')" class="w-full p-4 rounded-xl border border-ivory-border bg-ivory-50 hover:border-gold-400 hover:bg-gold-100/40 flex items-center justify-between text-left transition group">
+                <div>
+                  <div class="font-serif text-base font-bold text-navy-900 group-hover:text-gold-600 transition">${formatFormLabel(form)}</div>
+                  <div class="text-xs text-slate-500 mt-0.5">${hasPdf ? 'Opens PDF Brochure' : 'View Technical Specification Sheet'}</div>
+                </div>
+                <span class="px-3 py-1 rounded-full text-[11px] font-bold ${hasPdf ? 'bg-gold-100 text-gold-600 border border-gold-400/40' : 'bg-white text-navy-900 border border-ivory-border'}">
+                  ${hasPdf ? 'PDF ↗' : 'View →'}
+                </span>
+              </button>
+            `;
+	}).join('')}
+        </div>
+      `;
+
+	modal.classList.remove('hidden');
+	modal.classList.add('flex');
+}
+
+/**
+ * Open either the PDF (if available for product + form) or the Spec Sheet Modal Box
+ */
+function openFormDetails(productId, selectedForm) {
+	const product = PRODUCTS.find(p => p.id === productId);
+	if (!product) return;
+
+	const pdfLink = product.pdfUrls && product.pdfUrls[selectedForm] ? product.pdfUrls[selectedForm].trim() : '';
+
+	if (pdfLink) {
+		closeSpecModal();
+		window.open(pdfLink, '_blank', 'noopener,noreferrer');
+		return;
+	}
+
+	const formLabel = formatFormLabel(selectedForm);
+	const waHref = buildWhatsAppUrl(`Hello ${SITE_CONFIG.companyName}, I reviewed the technical specification sheet for ${product.name} (${formLabel}, HS ${product.hsCode}) and would like a quotation.`);
 	const modal = document.getElementById('specModal');
 	const content = document.getElementById('specModalContent');
 
@@ -329,21 +559,22 @@ function openSpecModal(productId) {
         <div class="bg-navy-900 text-white p-6 flex items-start justify-between gap-4">
           <div>
             <div class="text-[10px] font-bold tracking-[0.18em] text-gold-400 uppercase">Technical Specification Sheet</div>
-            <h3 class="mt-1 font-serif text-2xl font-bold">${product.name}</h3>
-            <div class="mt-1 text-xs text-slate-300">Star Ocean Exim • Jamnagar, Gujarat, India</div>
+            <h3 class="mt-1 font-serif text-2xl font-bold">${product.name} — ${formLabel}</h3>
+            <div class="mt-1 text-xs text-slate-300">${SITE_CONFIG.companyName} • ${SITE_CONFIG.location}</div>
           </div>
           <button type="button" onclick="closeSpecModal()" class="no-print p-2 rounded-lg bg-navy-800 text-slate-300 hover:text-white" aria-label="Close modal">✕</button>
         </div>
         <div class="p-6 space-y-5">
           <p class="text-sm text-slate-600 leading-relaxed">${product.description}</p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border"><div class="text-[10px] font-bold uppercase text-slate-400">Selected Form</div><div class="font-bold text-gold-600 mt-0.5">${formLabel}</div></div>
             <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border"><div class="text-[10px] font-bold uppercase text-slate-400">HS Code</div><div class="font-bold text-navy-900 mt-0.5">${product.hsCode}</div></div>
             <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border"><div class="text-[10px] font-bold uppercase text-slate-400">Origin</div><div class="font-bold text-navy-900 mt-0.5">${product.origin}</div></div>
             <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border"><div class="text-[10px] font-bold uppercase text-slate-400">Moisture Content</div><div class="font-bold text-navy-900 mt-0.5">${product.moisture}</div></div>
             <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border"><div class="text-[10px] font-bold uppercase text-slate-400">Shelf Life</div><div class="font-bold text-navy-900 mt-0.5">${product.shelfLife}</div></div>
+            <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border"><div class="text-[10px] font-bold uppercase text-slate-400">Available Forms</div><div class="font-bold text-navy-900 mt-0.5">${product.forms.map(formatFormLabel).join(' • ')}</div></div>
             <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border sm:col-span-2"><div class="text-[10px] font-bold uppercase text-slate-400">Granulation / Mesh Size</div><div class="font-bold text-navy-900 mt-0.5">${product.meshSize}</div></div>
             <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border sm:col-span-2"><div class="text-[10px] font-bold uppercase text-slate-400">Export Packaging</div><div class="font-bold text-navy-900 mt-0.5">${product.packaging}</div></div>
-            <div class="p-3.5 rounded-xl bg-ivory-50 border border-ivory-border sm:col-span-2"><div class="text-[10px] font-bold uppercase text-slate-400">Available Forms</div><div class="font-bold text-navy-900 mt-0.5">${product.forms.join(' • ')}</div></div>
           </div>
 
           <div class="no-print pt-3 flex flex-col sm:flex-row gap-3">
@@ -438,6 +669,12 @@ function showToast(msg) {
  * Initialize Interactive Controls on DOM Ready
  */
 document.addEventListener('DOMContentLoaded', () => {
+	// Update "All Products" pill count automatically
+	const allFilterBtn = document.querySelector('.filter-pill[data-filter="all"]');
+	if (allFilterBtn) {
+		allFilterBtn.textContent = `All Products (${PRODUCTS.length})`;
+	}
+
 	// Populate Product Select Dropdown in Inquiry Form
 	const productSelect = document.getElementById('inqProduct');
 	PRODUCTS.forEach(p => {
@@ -585,48 +822,5 @@ document.addEventListener('DOMContentLoaded', () => {
 		document.body.removeChild(temp);
 	});
 });
-
-
-tailwind.config = {
-			theme: {
-				extend: {
-					colors: {
-						navy: {
-							950: '#050E1B',
-							900: '#071324',
-							800: '#0D1E36',
-							700: '#132947',
-							600: '#1B375E',
-						},
-						ivory: {
-							50: '#FBF9F5',
-							100: '#F9F6F0',
-							200: '#EFE9DC',
-							border: '#E8E1D3',
-						},
-						gold: {
-							100: '#FEF7E6',
-							300: '#F3C856',
-							400: '#E6B33D',
-							500: '#D49E2A',
-							600: '#B3801A',
-						},
-					},
-					fontFamily: {
-						serif: ['Cinzel', 'Georgia', 'serif'],
-						editorial: ['"Playfair Display"', 'Georgia', 'serif'],
-						sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-					},
-					boxShadow: {
-						card: '0 8px 30px -12px rgba(7, 19, 36, 0.08)',
-						gold: '0 8px 24px -6px rgba(212, 158, 42, 0.45)',
-					},
-				},
-			},
-		};
-
-		console.log("RAHIL!!!!");
-		console.log("RK!!!!");
-
 
 
