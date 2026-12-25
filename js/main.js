@@ -52,7 +52,7 @@ const PRODUCTS = [
 			'SLICES': './brochures/star-ocean-exim-red-onion-slices.pdf',
 			'FLAKES': './brochures/star-ocean-exim-red-onion-flakes.pdf',
 		},
-		image: '',
+		image: './images/products/red-onion.webp',
 	},
 	{
 		id: 'pink-onion',
@@ -71,7 +71,7 @@ const PRODUCTS = [
 			'SLICES': './brochures/star-ocean-exim-pink-onion-slices.pdf',
 			'FLAKES': './brochures/star-ocean-exim-pink-onion-flakes.pdf',
 		},
-		image: './images/products/pink-onion.png',
+		image: './images/products/pink-onion.webp',
 	},
 	{
 		id: 'garlic',
@@ -108,7 +108,7 @@ const PRODUCTS = [
 			'SLICES': './brochures/star-ocean-exim-turmeric-slices.pdf',
 			'FLAKES': './brochures/star-ocean-exim-turmeric-flakes.pdf',
 		},
-		image: '',
+		image: './images/products/turmeric.webp',
 	},
 	{
 		id: 'drumstick',
@@ -182,7 +182,7 @@ const PRODUCTS = [
 			'FLAKES': './brochures/star-ocean-exim-potato-flakes.pdf',
 			'SLICES': './brochures/star-ocean-exim-potato-slices.pdf',
 		},
-		image: './images/products/potato.png',
+		image: './images/products/potato.webp',
 	},
 	{
 		id: 'tomato',
@@ -201,7 +201,7 @@ const PRODUCTS = [
 			'SLICES': '',
 			'FLAKES': '',
 		},
-		image: '',
+		image: './images/products/tomato.webp',
 	},
 	{
 		id: 'green-peas',
@@ -219,7 +219,7 @@ const PRODUCTS = [
 			'POWDER': '',
 			'FLAKES': '',
 		},
-		image: './images/products/green-peas.png',
+		image: './images/products/green-peas.webp',
 	},
 	{
 		id: 'beetroot',
@@ -256,7 +256,7 @@ const PRODUCTS = [
 			'POWDER': './brochures/star-ocean-exim-cabbage-powder.pdf',
 			'FLAKES': './brochures/star-ocean-exim-cabbage-flakes.pdf',
 		},
-		image: '',
+		image: './images/products/cabbage.webp',
 	},
 	{
 		id: 'green-pepper',
@@ -275,7 +275,7 @@ const PRODUCTS = [
 			'FLAKES': '',
 			'SLICES': '',
 		},
-		image: '',
+		image: './images/products/green-pepper.webp',
 	},
 	{
 		id: 'bell-pepper',
@@ -293,7 +293,7 @@ const PRODUCTS = [
 			'POWDER': '',
 			'FLAKES': '',
 		},
-		image: '',
+		image: './images/products/bell-pepper.webp',
 	},
 	{
 		id: 'cumin-seeds',
@@ -311,7 +311,7 @@ const PRODUCTS = [
 			'POWDER': './brochures/star-ocean-exim-cumin-powder.pdf',
 			'WHOLE SEEDS': './brochures/star-ocean-exim-whole-cumin-seeds.pdf',
 		},
-		image: '',
+		image: './images/products/cumin-seeds.webp',
 	},
 ];
 
@@ -520,7 +520,7 @@ function openSpecModal(productId) {
               <button type="button" onclick="openFormDetails('${product.id}', '${form}')" class="w-full p-4 rounded-xl border border-ivory-border bg-ivory-50 hover:border-gold-400 hover:bg-gold-100/40 flex items-center justify-between text-left transition group">
                 <div>
                   <div class="font-serif text-base font-bold text-navy-900 group-hover:text-gold-600 transition">${formatFormLabel(form)}</div>
-                  <div class="text-xs text-slate-500 mt-0.5">${hasPdf ? 'Opens PDF Brochure' : 'View Technical Specification Sheet'}</div>
+                  <div class="text-xs text-slate-500 mt-0.5">${hasPdf ? 'Open Technical Specification' : 'Open Technical Specification'}</div>
                 </div>
                 <span class="px-3 py-1 rounded-full text-[11px] font-bold ${hasPdf ? 'bg-gold-100 text-gold-600 border border-gold-400/40' : 'bg-white text-navy-900 border border-ivory-border'}">
                   ${hasPdf ? 'PDF ↗' : 'View →'}
