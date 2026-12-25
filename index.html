@@ -12,8 +12,8 @@
 	<!-- Google Fonts: Cinzel (Headings), Playfair Display (Editorial Italic), Plus Jakarta Sans (Body/UI) -->
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link
-		href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+	<link 
+		href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
 		rel="stylesheet" />
 
 	<link href="css/styles.css" rel="stylesheet" />
@@ -33,32 +33,31 @@
 							600: '#1B375E',
 						},
 						ivory: {
-							50: '#FBF9F5',
-							100: '#F9F6F0',
-							200: '#EFE9DC',
-							border: '#E8E1D3',
+							50: '#FFFFFF',
+							100: '#F4F8FC',
+							200: '#E6EFF8',
+							border: '#DCE6F2',
 						},
 						gold: {
-							100: '#FEF7E6',
-							300: '#F3C856',
-							400: '#E6B33D',
-							500: '#D49E2A',
-							600: '#B3801A',
+							100: '#E0F7FA',
+							300: '#38BDF8',
+							400: '#06B6D4',
+							500: '#2563EB',
+							600: '#1D4ED8',
 						},
 					},
 					fontFamily: {
-						serif: ['Cinzel', 'Georgia', 'serif'],
+						serif: ['Outfit', 'system-ui', 'sans-serif'],
 						editorial: ['"Playfair Display"', 'Georgia', 'serif'],
 						sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
 					},
 					boxShadow: {
 						card: '0 8px 30px -12px rgba(7, 19, 36, 0.08)',
-						gold: '0 8px 24px -6px rgba(212, 158, 42, 0.45)',
+						gold: '0 8px 24px -6px rgba(37, 99, 235, 0.42)',
 					},
 				},
 			},
 		};
-	
 	</script>
 
 </head>
@@ -778,8 +777,8 @@
 					aria-label="Maritime trade routes from Gujarat, India to Southeast Asia">
 					<defs>
 						<radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
-							<stop offset="0%" stop-color="#F3C856" stop-opacity="0.7" />
-							<stop offset="100%" stop-color="#F3C856" stop-opacity="0" />
+							<stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7" />
+							<stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
 						</radialGradient>
 						<linearGradient id="oceanBg" x1="0" y1="0" x2="1" y2="1">
 							<stop offset="0%" stop-color="#071324" />
@@ -813,7 +812,7 @@
 					</g>
 
 					<!-- Animated Dashed Gold Maritime Arcs from Gujarat (172, 132) -->
-					<g fill="none" stroke="#E6B33D" stroke-width="2" stroke-linecap="round">
+					<g fill="none" stroke="#06B6D4" stroke-width="2" stroke-linecap="round">
 						<!-- To Bangkok -->
 						<path class="trade-arc" d="M172 132 Q360 220 520 175" />
 						<!-- To Ho Chi Minh -->
@@ -833,15 +832,15 @@
 						<animate attributeName="r" values="16;28;16" dur="2.6s" repeatCount="indefinite" />
 						<animate attributeName="opacity" values="0.9;0.3;0.9" dur="2.6s" repeatCount="indefinite" />
 					</circle>
-					<circle cx="172" cy="132" r="6" fill="#F3C856" stroke="#071324" stroke-width="2" />
-					<g font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#F3C856">
+					<circle cx="172" cy="132" r="6" fill="#38BDF8" stroke="#071324" stroke-width="2" />
+					<g font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" fill="#38BDF8">
 						<text x="112" y="114">GUJARAT, INDIA</text>
 						<text x="112" y="126" font-size="9" fill="#94A3B8" font-weight="500">Mundra • Pipavav •
 							Kandla</text>
 					</g>
 
 					<!-- Destination Port Nodes -->
-					<g fill="#F3C856" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600">
+					<g fill="#38BDF8" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600">
 						<circle cx="520" cy="175" r="4.5" /><text x="530" y="172" fill="#E2E8F0">Bangkok</text>
 						<circle cx="585" cy="205" r="4.5" /><text x="596" y="208" fill="#E2E8F0">Ho Chi Minh</text>
 						<circle cx="525" cy="255" r="4.5" /><text x="445" y="258" fill="#E2E8F0">Port Klang</text>

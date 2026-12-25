@@ -356,7 +356,7 @@ function createProductMoundSVG(product) {
             </radialGradient>
           </defs>
           <!-- Concentric Elliptical Platform -->
-          <ellipse cx="140" cy="110" rx="95" ry="18" fill="none" stroke="#E6B33D" stroke-opacity="0.22" stroke-width="1"/>
+          <ellipse cx="140" cy="110" rx="95" ry="18" fill="none" stroke="#06B6D4" stroke-opacity="0.22" stroke-width="1"/>
           <ellipse cx="140" cy="110" rx="68" ry="12" fill="#050E1B" fill-opacity="0.65"/>
           <!-- Dehydrated Powder/Flake Mound -->
           <path d="M62 108 Q85 45 140 30 Q195 45 218 108 Q140 124 62 108 Z" fill="url(#${gradId})"/>
